@@ -1,0 +1,7 @@
+ void main() {
+   dynamic name = 'Alice';
+   name = 25;
+ print("Welcome $name");  
+ }
+
+// Dahil ang dynamic ay may kakayang maghold ng kahit anong variable kaya ito ang dahilan kung bakit hindi siya nagcacause ng eerror.  
